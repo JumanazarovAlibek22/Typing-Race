@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Typing Race - Botga Qarshi | Tez Yozish O'yini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-container">
+    <div class="race-header">
+        <div class="player-card">
+            <div class="racer-name">🏃 SIZ (Player)</div>
+            <div class="score" id="playerScore">0</div>
+            <div class="progress-bar-bg"><div class="progress-fill" id="playerProgress"></div></div>
+        </div>
+        <div class="bot-card">
+            <div class="racer-name">🤖 BOT (AI)</div>
+            <div class="score" id="botScore">0</div>
+            <div class="progress-bar-bg"><div class="progress-fill bot-progress" id="botProgress"></div></div>
+        </div>
+    </div>
+
+    <div class="timer-area">
+        ⏱️ Qolgan vaqt: <span id="countdownTimer">60</span> soniya
+    </div>
+
+    <div class="word-arena">
+        <div class="target-word" id="currentWord">yuklanmoqda...</div>
+        <div class="input-section">
+            <input type="text" id="userInput" placeholder="So'zni yozib Enter bosing..." autocomplete="off">
+        </div>
+        <div class="status" id="gameStatusMsg">✨ "Yangi O'yin" tugmasini bosing ✨</div>
+    </div>
+
+    <div class="game-controls">
+        <button id="newGameBtn">🎮 Yangi O'yin</button>
+        <button id="resetBtn">🔄 Reset</button>
+    </div>
+    <div class="info">
+        ⚡ Bot har 0.5-1.2 sekundda so'z yozadi | 15 ball g'alaba | Tezroq yozing!
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

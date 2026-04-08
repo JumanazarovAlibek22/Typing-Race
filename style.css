@@ -1,0 +1,194 @@
+    * {
+            box-sizing: border-box;
+            user-select: none;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0a0f1e 0%, #0c1222 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', 'Fira Code', monospace;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .game-container {
+            max-width: 1000px;
+            width: 100%;
+            background: rgba(18, 25, 45, 0.8);
+            backdrop-filter: blur(3px);
+            border-radius: 2rem;
+            padding: 1.5rem;
+            box-shadow: 0 25px 45px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(80, 180, 255, 0.3);
+        }
+
+        .race-header {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .player-card, .bot-card {
+            flex: 1;
+            text-align: center;
+            background: #0b1022;
+            border-radius: 1.5rem;
+            padding: 1rem;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+        }
+
+        .player-card {
+            background: linear-gradient(135deg, #0a1a2e, #0a1220);
+            border-bottom: 4px solid #3b82f6;
+        }
+
+        .bot-card {
+            background: linear-gradient(135deg, #1e1428, #0f0a18);
+            border-bottom: 4px solid #f97316;
+        }
+
+        .racer-name {
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+
+        .player-card .racer-name { color: #60a5fa; }
+        .bot-card .racer-name { color: #fb923c; }
+
+        .score {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin: 10px 0;
+            font-family: monospace;
+        }
+
+        .progress-bar-bg {
+            background: #1e293b;
+            border-radius: 30px;
+            height: 10px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            width: 0%;
+            height: 100%;
+            background: #3b82f6;
+            border-radius: 30px;
+            transition: width 0.2s ease;
+        }
+
+        .bot-progress {
+            background: #f97316;
+        }
+
+        .timer-area {
+            background: #00000066;
+            padding: 0.5rem;
+            border-radius: 2rem;
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            color: #facc15;
+        }
+
+        .word-arena {
+            background: #020617cc;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .target-word {
+            font-size: 3rem;
+            font-weight: bold;
+            font-family: 'Fira Code', monospace;
+            background: #00000066;
+            padding: 0.8rem 1.5rem;
+            display: inline-block;
+            border-radius: 1.5rem;
+            color: #e2e8f0;
+            text-shadow: 0 0 5px #3b82f6;
+            letter-spacing: 3px;
+        }
+
+        .input-section {
+            margin-top: 1.5rem;
+        }
+
+        #userInput {
+            width: 100%;
+            max-width: 500px;
+            padding: 1rem 1.5rem;
+            font-size: 1.5rem;
+            font-family: 'Fira Code', monospace;
+            background: #0f172a;
+            border: 2px solid #3b82f6;
+            border-radius: 50px;
+            color: white;
+            text-align: center;
+            outline: none;
+        }
+
+        #userInput:focus {
+            border-color: #facc15;
+            box-shadow: 0 0 10px #facc15;
+        }
+
+        .status {
+            margin-top: 1rem;
+            font-size: 1.1rem;
+            background: #00000070;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            display: inline-block;
+        }
+
+        .game-controls {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        button {
+            background: #1e293b;
+            border: none;
+            font-size: 1rem;
+            font-weight: bold;
+            padding: 10px 25px;
+            border-radius: 40px;
+            color: white;
+            cursor: pointer;
+            transition: 0.1s;
+        }
+
+        button:hover {
+            transform: scale(1.02);
+            filter: brightness(1.1);
+        }
+
+        #newGameBtn {
+            background: #2563eb;
+        }
+
+        #resetBtn {
+            background: #475569;
+        }
+
+        .info {
+            margin-top: 1rem;
+            font-size: 0.8rem;
+            text-align: center;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            .target-word { font-size: 1.8rem; }
+            #userInput { font-size: 1.2rem; }
+            .score { font-size: 1.8rem; }
+        }
